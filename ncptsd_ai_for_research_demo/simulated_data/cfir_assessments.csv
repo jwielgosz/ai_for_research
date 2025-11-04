@@ -1,0 +1,211 @@
+clinician_id,construct,likert_rating,qualitative_theme
+C001,Intervention Characteristics: Relative Advantage,4.53,Improved guidance for exposure therapy barriers
+C001,Intervention Characteristics: Adaptability,4.7,Desire for mobile app refinements
+C001,Inner Setting: Implementation Climate,4.62,Need for tighter EHR integration
+C001,Inner Setting: Leadership Engagement,3.73,Desire for mobile app refinements
+C001,Characteristics of Individuals: Knowledge & Beliefs,4.19,Improved guidance for exposure therapy barriers
+C001,Process: Engaging Champions,4.55,Enhanced confidence managing comorbidities
+C001,Outer Setting: Patient Needs & Resources,2.66,Improved guidance for exposure therapy barriers
+C002,Intervention Characteristics: Relative Advantage,3.29,Enhanced confidence managing comorbidities
+C002,Intervention Characteristics: Adaptability,3.42,Improved guidance for exposure therapy barriers
+C002,Inner Setting: Implementation Climate,3.15,Need for tighter EHR integration
+C002,Inner Setting: Leadership Engagement,3.16,Enhanced confidence managing comorbidities
+C002,Characteristics of Individuals: Knowledge & Beliefs,3.42,Need for tighter EHR integration
+C002,Process: Engaging Champions,3.38,Desire for mobile app refinements
+C002,Outer Setting: Patient Needs & Resources,2.65,Enhanced confidence managing comorbidities
+C003,Intervention Characteristics: Relative Advantage,3.22,Time savings for treatment planning
+C003,Intervention Characteristics: Adaptability,3.84,Need for tighter EHR integration
+C003,Inner Setting: Implementation Climate,3.86,Need for tighter EHR integration
+C003,Inner Setting: Leadership Engagement,3.34,Time savings for treatment planning
+C003,Characteristics of Individuals: Knowledge & Beliefs,3.31,Need for tighter EHR integration
+C003,Process: Engaging Champions,3.7,Need for tighter EHR integration
+C003,Outer Setting: Patient Needs & Resources,4.11,Desire for mobile app refinements
+C004,Intervention Characteristics: Relative Advantage,2.33,Desire for mobile app refinements
+C004,Intervention Characteristics: Adaptability,3.1,Need for tighter EHR integration
+C004,Inner Setting: Implementation Climate,3.61,Enhanced confidence managing comorbidities
+C004,Inner Setting: Leadership Engagement,3.11,Improved guidance for exposure therapy barriers
+C004,Characteristics of Individuals: Knowledge & Beliefs,3.04,Improved guidance for exposure therapy barriers
+C004,Process: Engaging Champions,3.37,Need for tighter EHR integration
+C004,Outer Setting: Patient Needs & Resources,3.47,Time savings for treatment planning
+C005,Intervention Characteristics: Relative Advantage,3.58,Concerns about over-reliance on AI
+C005,Intervention Characteristics: Adaptability,3.93,Improved guidance for exposure therapy barriers
+C005,Inner Setting: Implementation Climate,4.71,Time savings for treatment planning
+C005,Inner Setting: Leadership Engagement,3.94,Improved guidance for exposure therapy barriers
+C005,Characteristics of Individuals: Knowledge & Beliefs,3.74,Concerns about over-reliance on AI
+C005,Process: Engaging Champions,4.04,Time savings for treatment planning
+C005,Outer Setting: Patient Needs & Resources,3.76,Concerns about over-reliance on AI
+C006,Intervention Characteristics: Relative Advantage,2.38,Enhanced confidence managing comorbidities
+C006,Intervention Characteristics: Adaptability,2.33,Improved guidance for exposure therapy barriers
+C006,Inner Setting: Implementation Climate,2.69,Time savings for treatment planning
+C006,Inner Setting: Leadership Engagement,3.7,Time savings for treatment planning
+C006,Characteristics of Individuals: Knowledge & Beliefs,2.69,Improved guidance for exposure therapy barriers
+C006,Process: Engaging Champions,2.63,Time savings for treatment planning
+C006,Outer Setting: Patient Needs & Resources,3.63,Concerns about over-reliance on AI
+C007,Intervention Characteristics: Relative Advantage,2.5,Time savings for treatment planning
+C007,Intervention Characteristics: Adaptability,4.37,Enhanced confidence managing comorbidities
+C007,Inner Setting: Implementation Climate,2.45,Enhanced confidence managing comorbidities
+C007,Inner Setting: Leadership Engagement,2.78,Time savings for treatment planning
+C007,Characteristics of Individuals: Knowledge & Beliefs,3.42,Concerns about over-reliance on AI
+C007,Process: Engaging Champions,3.92,Need for tighter EHR integration
+C007,Outer Setting: Patient Needs & Resources,2.63,Enhanced confidence managing comorbidities
+C008,Intervention Characteristics: Relative Advantage,3.35,Time savings for treatment planning
+C008,Intervention Characteristics: Adaptability,2.44,Improved guidance for exposure therapy barriers
+C008,Inner Setting: Implementation Climate,2.07,Need for tighter EHR integration
+C008,Inner Setting: Leadership Engagement,2.31,Desire for mobile app refinements
+C008,Characteristics of Individuals: Knowledge & Beliefs,2.37,Time savings for treatment planning
+C008,Process: Engaging Champions,2.35,Concerns about over-reliance on AI
+C008,Outer Setting: Patient Needs & Resources,1.28,Enhanced confidence managing comorbidities
+C009,Intervention Characteristics: Relative Advantage,3.43,Desire for mobile app refinements
+C009,Intervention Characteristics: Adaptability,3.36,Concerns about over-reliance on AI
+C009,Inner Setting: Implementation Climate,3.36,Desire for mobile app refinements
+C009,Inner Setting: Leadership Engagement,3.91,Time savings for treatment planning
+C009,Characteristics of Individuals: Knowledge & Beliefs,3.64,Concerns about over-reliance on AI
+C009,Process: Engaging Champions,3.25,Enhanced confidence managing comorbidities
+C009,Outer Setting: Patient Needs & Resources,3.18,Concerns about over-reliance on AI
+C010,Intervention Characteristics: Relative Advantage,3.44,Concerns about over-reliance on AI
+C010,Intervention Characteristics: Adaptability,2.88,Concerns about over-reliance on AI
+C010,Inner Setting: Implementation Climate,3.85,Concerns about over-reliance on AI
+C010,Inner Setting: Leadership Engagement,2.93,Enhanced confidence managing comorbidities
+C010,Characteristics of Individuals: Knowledge & Beliefs,3.43,Concerns about over-reliance on AI
+C010,Process: Engaging Champions,2.92,Improved guidance for exposure therapy barriers
+C010,Outer Setting: Patient Needs & Resources,3.29,Enhanced confidence managing comorbidities
+C011,Intervention Characteristics: Relative Advantage,3.27,Improved guidance for exposure therapy barriers
+C011,Intervention Characteristics: Adaptability,2.93,Enhanced confidence managing comorbidities
+C011,Inner Setting: Implementation Climate,4.02,Time savings for treatment planning
+C011,Inner Setting: Leadership Engagement,3.19,Concerns about over-reliance on AI
+C011,Characteristics of Individuals: Knowledge & Beliefs,4.18,Desire for mobile app refinements
+C011,Process: Engaging Champions,4.39,Need for tighter EHR integration
+C011,Outer Setting: Patient Needs & Resources,4.56,Desire for mobile app refinements
+C012,Intervention Characteristics: Relative Advantage,3.27,Enhanced confidence managing comorbidities
+C012,Intervention Characteristics: Adaptability,3.61,Enhanced confidence managing comorbidities
+C012,Inner Setting: Implementation Climate,3.44,Need for tighter EHR integration
+C012,Inner Setting: Leadership Engagement,3.54,Need for tighter EHR integration
+C012,Characteristics of Individuals: Knowledge & Beliefs,3.8,Desire for mobile app refinements
+C012,Process: Engaging Champions,3.85,Desire for mobile app refinements
+C012,Outer Setting: Patient Needs & Resources,3.96,Desire for mobile app refinements
+C013,Intervention Characteristics: Relative Advantage,2.3,Time savings for treatment planning
+C013,Intervention Characteristics: Adaptability,3.66,Concerns about over-reliance on AI
+C013,Inner Setting: Implementation Climate,2.54,Enhanced confidence managing comorbidities
+C013,Inner Setting: Leadership Engagement,2.34,Need for tighter EHR integration
+C013,Characteristics of Individuals: Knowledge & Beliefs,2.5,Improved guidance for exposure therapy barriers
+C013,Process: Engaging Champions,2.21,Desire for mobile app refinements
+C013,Outer Setting: Patient Needs & Resources,2.65,Enhanced confidence managing comorbidities
+C014,Intervention Characteristics: Relative Advantage,2.4,Need for tighter EHR integration
+C014,Intervention Characteristics: Adaptability,2.84,Need for tighter EHR integration
+C014,Inner Setting: Implementation Climate,2.83,Time savings for treatment planning
+C014,Inner Setting: Leadership Engagement,2.44,Enhanced confidence managing comorbidities
+C014,Characteristics of Individuals: Knowledge & Beliefs,2.88,Concerns about over-reliance on AI
+C014,Process: Engaging Champions,2.65,Need for tighter EHR integration
+C014,Outer Setting: Patient Needs & Resources,3.14,Enhanced confidence managing comorbidities
+C015,Intervention Characteristics: Relative Advantage,3.98,Concerns about over-reliance on AI
+C015,Intervention Characteristics: Adaptability,3.34,Need for tighter EHR integration
+C015,Inner Setting: Implementation Climate,3.72,Enhanced confidence managing comorbidities
+C015,Inner Setting: Leadership Engagement,3.75,Need for tighter EHR integration
+C015,Characteristics of Individuals: Knowledge & Beliefs,3.8,Enhanced confidence managing comorbidities
+C015,Process: Engaging Champions,3.41,Desire for mobile app refinements
+C015,Outer Setting: Patient Needs & Resources,3.76,Time savings for treatment planning
+C016,Intervention Characteristics: Relative Advantage,3.9,Enhanced confidence managing comorbidities
+C016,Intervention Characteristics: Adaptability,4.24,Desire for mobile app refinements
+C016,Inner Setting: Implementation Climate,3.25,Improved guidance for exposure therapy barriers
+C016,Inner Setting: Leadership Engagement,4.31,Enhanced confidence managing comorbidities
+C016,Characteristics of Individuals: Knowledge & Beliefs,4.12,Enhanced confidence managing comorbidities
+C016,Process: Engaging Champions,3.83,Enhanced confidence managing comorbidities
+C016,Outer Setting: Patient Needs & Resources,3.67,Enhanced confidence managing comorbidities
+C017,Intervention Characteristics: Relative Advantage,3.67,Improved guidance for exposure therapy barriers
+C017,Intervention Characteristics: Adaptability,4.1,Need for tighter EHR integration
+C017,Inner Setting: Implementation Climate,4.25,Need for tighter EHR integration
+C017,Inner Setting: Leadership Engagement,4.49,Time savings for treatment planning
+C017,Characteristics of Individuals: Knowledge & Beliefs,3.6,Need for tighter EHR integration
+C017,Process: Engaging Champions,4.29,Improved guidance for exposure therapy barriers
+C017,Outer Setting: Patient Needs & Resources,3.95,Concerns about over-reliance on AI
+C018,Intervention Characteristics: Relative Advantage,3.59,Improved guidance for exposure therapy barriers
+C018,Intervention Characteristics: Adaptability,2.61,Time savings for treatment planning
+C018,Inner Setting: Implementation Climate,3.54,Time savings for treatment planning
+C018,Inner Setting: Leadership Engagement,3.14,Improved guidance for exposure therapy barriers
+C018,Characteristics of Individuals: Knowledge & Beliefs,4.18,Concerns about over-reliance on AI
+C018,Process: Engaging Champions,3.71,Need for tighter EHR integration
+C018,Outer Setting: Patient Needs & Resources,3.5,Concerns about over-reliance on AI
+C019,Intervention Characteristics: Relative Advantage,3.28,Time savings for treatment planning
+C019,Intervention Characteristics: Adaptability,3.3,Time savings for treatment planning
+C019,Inner Setting: Implementation Climate,3.46,Time savings for treatment planning
+C019,Inner Setting: Leadership Engagement,3.51,Desire for mobile app refinements
+C019,Characteristics of Individuals: Knowledge & Beliefs,2.81,Improved guidance for exposure therapy barriers
+C019,Process: Engaging Champions,2.46,Time savings for treatment planning
+C019,Outer Setting: Patient Needs & Resources,3.36,Need for tighter EHR integration
+C020,Intervention Characteristics: Relative Advantage,3.83,Concerns about over-reliance on AI
+C020,Intervention Characteristics: Adaptability,4.47,Time savings for treatment planning
+C020,Inner Setting: Implementation Climate,3.28,Enhanced confidence managing comorbidities
+C020,Inner Setting: Leadership Engagement,3.81,Concerns about over-reliance on AI
+C020,Characteristics of Individuals: Knowledge & Beliefs,3.09,Concerns about over-reliance on AI
+C020,Process: Engaging Champions,3.67,Enhanced confidence managing comorbidities
+C020,Outer Setting: Patient Needs & Resources,4.91,Concerns about over-reliance on AI
+C021,Intervention Characteristics: Relative Advantage,4.22,Improved guidance for exposure therapy barriers
+C021,Intervention Characteristics: Adaptability,4.02,Need for tighter EHR integration
+C021,Inner Setting: Implementation Climate,2.92,Need for tighter EHR integration
+C021,Inner Setting: Leadership Engagement,3.75,Enhanced confidence managing comorbidities
+C021,Characteristics of Individuals: Knowledge & Beliefs,4.22,Improved guidance for exposure therapy barriers
+C021,Process: Engaging Champions,3.52,Concerns about over-reliance on AI
+C021,Outer Setting: Patient Needs & Resources,4.24,Desire for mobile app refinements
+C022,Intervention Characteristics: Relative Advantage,2.7,Need for tighter EHR integration
+C022,Intervention Characteristics: Adaptability,2.75,Need for tighter EHR integration
+C022,Inner Setting: Implementation Climate,3.23,Time savings for treatment planning
+C022,Inner Setting: Leadership Engagement,2.02,Need for tighter EHR integration
+C022,Characteristics of Individuals: Knowledge & Beliefs,2.83,Concerns about over-reliance on AI
+C022,Process: Engaging Champions,2.69,Desire for mobile app refinements
+C022,Outer Setting: Patient Needs & Resources,3.38,Concerns about over-reliance on AI
+C023,Intervention Characteristics: Relative Advantage,3.68,Time savings for treatment planning
+C023,Intervention Characteristics: Adaptability,3.56,Improved guidance for exposure therapy barriers
+C023,Inner Setting: Implementation Climate,2.87,Enhanced confidence managing comorbidities
+C023,Inner Setting: Leadership Engagement,3.33,Concerns about over-reliance on AI
+C023,Characteristics of Individuals: Knowledge & Beliefs,3.82,Improved guidance for exposure therapy barriers
+C023,Process: Engaging Champions,2.66,Enhanced confidence managing comorbidities
+C023,Outer Setting: Patient Needs & Resources,3.79,Improved guidance for exposure therapy barriers
+C024,Intervention Characteristics: Relative Advantage,4.16,Desire for mobile app refinements
+C024,Intervention Characteristics: Adaptability,3.77,Desire for mobile app refinements
+C024,Inner Setting: Implementation Climate,4.39,Need for tighter EHR integration
+C024,Inner Setting: Leadership Engagement,4.24,Enhanced confidence managing comorbidities
+C024,Characteristics of Individuals: Knowledge & Beliefs,3.99,Improved guidance for exposure therapy barriers
+C024,Process: Engaging Champions,4.22,Need for tighter EHR integration
+C024,Outer Setting: Patient Needs & Resources,4.38,Concerns about over-reliance on AI
+C025,Intervention Characteristics: Relative Advantage,3.99,Desire for mobile app refinements
+C025,Intervention Characteristics: Adaptability,3.27,Desire for mobile app refinements
+C025,Inner Setting: Implementation Climate,4.49,Time savings for treatment planning
+C025,Inner Setting: Leadership Engagement,3.0,Need for tighter EHR integration
+C025,Characteristics of Individuals: Knowledge & Beliefs,3.47,Time savings for treatment planning
+C025,Process: Engaging Champions,3.54,Concerns about over-reliance on AI
+C025,Outer Setting: Patient Needs & Resources,3.39,Enhanced confidence managing comorbidities
+C026,Intervention Characteristics: Relative Advantage,3.28,Concerns about over-reliance on AI
+C026,Intervention Characteristics: Adaptability,2.12,Improved guidance for exposure therapy barriers
+C026,Inner Setting: Implementation Climate,4.24,Desire for mobile app refinements
+C026,Inner Setting: Leadership Engagement,3.39,Concerns about over-reliance on AI
+C026,Characteristics of Individuals: Knowledge & Beliefs,2.61,Need for tighter EHR integration
+C026,Process: Engaging Champions,2.97,Improved guidance for exposure therapy barriers
+C026,Outer Setting: Patient Needs & Resources,3.94,Desire for mobile app refinements
+C027,Intervention Characteristics: Relative Advantage,3.86,Concerns about over-reliance on AI
+C027,Intervention Characteristics: Adaptability,3.16,Need for tighter EHR integration
+C027,Inner Setting: Implementation Climate,3.36,Enhanced confidence managing comorbidities
+C027,Inner Setting: Leadership Engagement,3.93,Concerns about over-reliance on AI
+C027,Characteristics of Individuals: Knowledge & Beliefs,2.83,Time savings for treatment planning
+C027,Process: Engaging Champions,2.51,Desire for mobile app refinements
+C027,Outer Setting: Patient Needs & Resources,2.98,Desire for mobile app refinements
+C028,Intervention Characteristics: Relative Advantage,3.12,Need for tighter EHR integration
+C028,Intervention Characteristics: Adaptability,2.92,Desire for mobile app refinements
+C028,Inner Setting: Implementation Climate,3.42,Enhanced confidence managing comorbidities
+C028,Inner Setting: Leadership Engagement,3.93,Enhanced confidence managing comorbidities
+C028,Characteristics of Individuals: Knowledge & Beliefs,4.02,Improved guidance for exposure therapy barriers
+C028,Process: Engaging Champions,3.16,Need for tighter EHR integration
+C028,Outer Setting: Patient Needs & Resources,3.25,Need for tighter EHR integration
+C029,Intervention Characteristics: Relative Advantage,4.23,Improved guidance for exposure therapy barriers
+C029,Intervention Characteristics: Adaptability,4.24,Concerns about over-reliance on AI
+C029,Inner Setting: Implementation Climate,3.42,Improved guidance for exposure therapy barriers
+C029,Inner Setting: Leadership Engagement,3.6,Enhanced confidence managing comorbidities
+C029,Characteristics of Individuals: Knowledge & Beliefs,3.69,Improved guidance for exposure therapy barriers
+C029,Process: Engaging Champions,4.81,Desire for mobile app refinements
+C029,Outer Setting: Patient Needs & Resources,3.57,Concerns about over-reliance on AI
+C030,Intervention Characteristics: Relative Advantage,4.27,Concerns about over-reliance on AI
+C030,Intervention Characteristics: Adaptability,3.34,Time savings for treatment planning
+C030,Inner Setting: Implementation Climate,3.4,Improved guidance for exposure therapy barriers
+C030,Inner Setting: Leadership Engagement,2.66,Desire for mobile app refinements
+C030,Characteristics of Individuals: Knowledge & Beliefs,3.96,Enhanced confidence managing comorbidities
+C030,Process: Engaging Champions,3.92,Improved guidance for exposure therapy barriers
+C030,Outer Setting: Patient Needs & Resources,3.13,Concerns about over-reliance on AI

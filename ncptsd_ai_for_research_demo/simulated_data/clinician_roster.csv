@@ -1,0 +1,31 @@
+clinician_id,site,profession,years_experience,ptsd_caseload,engagement_propensity,retained_end_of_trial,dropout_week,baseline_self_efficacy
+C001,Northeast VA Medical Center,Psychologist,7.2,15,1.15,True,,3.32
+C002,Pacific VA Medical Center,Clinical Social Worker,6.9,20,0.9,False,11.0,2.72
+C003,Midwest VA Medical Center,Psychologist,7.2,22,0.731,True,,2.4
+C004,Midwest VA Medical Center,Licensed Professional Counselor,9.1,17,0.594,True,,2.46
+C005,Midwest VA Medical Center,Clinical Social Worker,7.2,13,0.882,True,,2.96
+C006,Pacific VA Medical Center,Licensed Professional Counselor,8.5,11,0.752,False,11.0,3.48
+C007,Northeast VA Medical Center,Psychologist,6.7,17,0.8,False,10.0,2.4
+C008,Pacific VA Medical Center,Nurse Practitioner,7.4,18,0.777,False,8.0,3.06
+C009,Northeast VA Medical Center,Licensed Professional Counselor,8.4,21,0.833,False,15.0,2.84
+C010,Northeast VA Medical Center,Licensed Professional Counselor,2.1,16,0.978,False,7.0,3.04
+C011,Midwest VA Medical Center,Psychologist,5.5,20,0.869,True,,3.62
+C012,Pacific VA Medical Center,Clinical Social Worker,5.1,11,0.831,True,,3.35
+C013,Pacific VA Medical Center,Psychologist,4.6,21,0.726,False,8.0,3.67
+C014,Pacific VA Medical Center,Psychologist,5.7,21,0.649,False,9.0,2.86
+C015,Pacific VA Medical Center,Clinical Social Worker,11.0,15,0.792,True,,2.71
+C016,Pacific VA Medical Center,Licensed Professional Counselor,3.9,25,0.844,True,,2.98
+C017,Midwest VA Medical Center,Nurse Practitioner,9.4,14,1.062,True,,3.39
+C018,Northeast VA Medical Center,Psychologist,1.5,19,0.866,True,,3.2
+C019,Pacific VA Medical Center,Psychologist,5.5,23,0.968,False,9.0,2.65
+C020,Midwest VA Medical Center,Clinical Social Worker,7.0,21,0.79,True,,3.1
+C021,Midwest VA Medical Center,Psychologist,8.3,20,0.708,True,,3.1
+C022,Midwest VA Medical Center,Psychologist,8.6,20,0.734,False,8.0,4.27
+C023,Northeast VA Medical Center,Clinical Social Worker,8.9,17,0.763,True,,3.97
+C024,Pacific VA Medical Center,Psychologist,5.5,18,1.105,True,,2.88
+C025,Pacific VA Medical Center,Clinical Social Worker,5.1,13,0.751,True,,2.88
+C026,Midwest VA Medical Center,Clinical Social Worker,9.1,19,0.951,False,7.0,2.45
+C027,Midwest VA Medical Center,Licensed Professional Counselor,5.9,26,0.742,True,,2.72
+C028,Pacific VA Medical Center,Licensed Professional Counselor,2.7,16,0.962,True,,3.35
+C029,Midwest VA Medical Center,Psychologist,3.1,18,0.896,False,13.0,3.74
+C030,Midwest VA Medical Center,Licensed Professional Counselor,3.7,11,0.831,False,15.0,2.72

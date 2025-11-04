@@ -1,0 +1,16 @@
+{
+  "n_clinicians": 30,
+  "n_sites": 3,
+  "patients_per_clinician": 8,
+  "target_enrollment": 36,
+  "seed": 42,
+  "output_files": {
+    "clinician_roster": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/clinician_roster.csv",
+    "weekly_engagement": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/weekly_engagement.csv",
+    "survey_responses": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/survey_responses.csv",
+    "patient_outcomes": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/patient_outcomes.csv",
+    "cfir_assessments": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/cfir_assessments.csv",
+    "safety_reviews": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/safety_reviews.csv",
+    "feasibility_summary": "/Users/wielgosz/Library/CloudStorage/OneDrive-Stanford/VA (OneDrive)/Talks and Trainings/My Talks/2025-11-04 All-staff Presentation/ncptsd_ai_for_research_demo/simulated_data/feasibility_summary.csv"
+  }
+}

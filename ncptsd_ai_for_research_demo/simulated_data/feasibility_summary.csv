@@ -1,0 +1,7 @@
+metric,estimate,success_criterion,meets_criterion
+Recruitment Rate,0.833,≥ 0.80,True
+Retention Rate,0.567,≥ 0.75,False
+Weekly Use (Avg Proportion of Intervention Weeks with ≥1 Session),0.708,≥ 0.50,True
+Clinicians Meeting Weekly Use Threshold,0.8,≥ 0.50,True
+System Usability Scale Mean,71.22,≥ 68,True
+Average Weekly Sessions During Intervention,2.0,Descriptive,True

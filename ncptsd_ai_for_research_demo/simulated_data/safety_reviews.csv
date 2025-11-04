@@ -1,0 +1,5 @@
+review_month,ai_recommendations_reviewed,escalations_to_human_expert,imminent_risk_flags,actions_required
+Month 1,118,2,1,No Action
+Month 2,122,1,0,Guideline Clarification
+Month 3,145,0,1,Guideline Clarification
+Month 4,140,1,1,No Action
